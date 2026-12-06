@@ -31,7 +31,7 @@ We build around one rule: **your data belongs on your computer.** You shouldn't 
 
 ## Apps
 
-### Nookorgni
+### Nookorgni Notch
 
 A notch and menu bar companion for MacBooks.
 
